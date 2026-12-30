@@ -12,3 +12,5 @@ A simple website where college students can:
 - Search items by name or category.
 - Filter between Lost and Found.
 - View item details and contact information.
+3.Harsha S Urs 
+-Created UI/UX for Demo_app

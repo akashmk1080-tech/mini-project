@@ -1,2 +1,14 @@
 Add your name.
 1. G Pushkar
+Team member 
+2. Manoj
+nothing to do 
+Demo_app:
+-------campus-Lost-and-Found website map------
+A simple website where college students can:
+- Report a lost item.
+- Report an item they found.
+- Browse reported items.
+- Search items by name or category.
+- Filter between Lost and Found.
+- View item details and contact information.
